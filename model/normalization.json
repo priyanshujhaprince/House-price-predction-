@@ -1,0 +1,44 @@
+{
+  "features": [
+    "SquareFoot",
+    "OverAll",
+    "RegistryDate",
+    "BasementArea",
+    "LivingArea",
+    "Bathroom",
+    "Wahroom",
+    "Kitchen",
+    "GarageCars",
+    "GarageArea"
+  ],
+  "mean": {
+    "Price": 275761.504,
+    "SquareFoot": 8564.667,
+    "OverAll": 4.978,
+    "RegistryDate": 1986.661,
+    "BasementArea": 1443.541,
+    "LivingArea": 2284.859,
+    "Bathroom": 1.49,
+    "Wahroom": 0.991,
+    "Kitchen": 1.475,
+    "GarageCars": 1.521,
+    "GarageArea": 489.174
+  },
+  "std": {
+    "Price": 130789.07745412835,
+    "SquareFoot": 3650.883271225061,
+    "OverAll": 2.622501858912592,
+    "RegistryDate": 20.59349603637032,
+    "BasementArea": 838.9956879025065,
+    "LivingArea": 1011.6612946628926,
+    "Bathroom": 1.117989266495882,
+    "Wahroom": 0.8055550881224697,
+    "Kitchen": 0.49937460888595436,
+    "GarageCars": 1.1355875131402247,
+    "GarageArea": 292.3432258903907
+  },
+  "target": "Price",
+  "lambda": 200,
+  "train_min": 50005,
+  "train_max": 499840
+}
